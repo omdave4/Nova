@@ -8,6 +8,7 @@
 .shop-heading {
   text-align: center;
   margin-bottom: 45px;
+  min-width: 0;
 }
 
 .shop-heading span {
@@ -42,6 +43,7 @@
 .category-filters {
   display: flex;
   flex-wrap: wrap;
+  min-width: 0;
   gap: 10px;
 }
 
@@ -66,6 +68,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
 }
 
 .shop-sort label {
@@ -137,7 +140,21 @@
 }
 
 @media (max-width: 420px) {
+  .shop-section {
+    padding-right: 4%;
+    padding-left: 4%;
+  }
+
   .shop-grid {
     grid-template-columns: 1fr;
+  }
+
+  .shop-sort {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .shop-sort select {
+    min-width: 0;
   }
 }

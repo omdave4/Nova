@@ -41,6 +41,7 @@
   background-color: #fff;
   padding: 45px;
   border: 1px solid #e8e3d9;
+  min-width: 0;
 }
 
 .checkout-form h2 {
@@ -133,5 +134,9 @@
   .checkout-row {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+
+  .checkout-heading h1 {
+    font-size: clamp(30px, 9vw, 36px);
   }
 }

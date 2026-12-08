@@ -56,6 +56,7 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
+  flex-wrap: wrap;
   padding: 18px;
   background-color: #f5f2ea;
   color: #17251f;
@@ -103,5 +104,9 @@
 
   .success-card h2 {
     font-size: 17px;
+  }
+
+  .success-card {
+    padding: 36px 18px;
   }
 }

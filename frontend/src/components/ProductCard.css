@@ -1,6 +1,7 @@
 
 .product-card {
   background-color: #fff;
+  min-width: 0;
   overflow: hidden;
   transition: 0.3s;
 }
@@ -13,7 +14,7 @@
 /* PRODUCT IMAGE */
 
 .product-image {
-  height: 280px;
+  height: clamp(200px, 28vw, 280px);
   position: relative;
   overflow: hidden;
   background-color: #eeeae1;
@@ -97,11 +98,13 @@
   font-size: 19px;
   color: #17251f;
   margin: 10px 0;
+  overflow-wrap: anywhere;
 }
 
 .product-price {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 12px;
   margin-bottom: 18px;
 }

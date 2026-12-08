@@ -53,12 +53,13 @@
 
 .wishlist-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
 }
 
 .wishlist-card {
   background-color: white;
+  min-width: 0;
   overflow: hidden;
   transition: 0.3s;
 }
@@ -127,6 +128,7 @@
   font-size: 19px;
   font-weight: 500;
   margin: 10px 0;
+  overflow-wrap: anywhere;
 }
 
 .wishlist-price {
@@ -222,5 +224,20 @@
 
   .wishlist-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .wishlist-section {
+    padding-right: 4%;
+    padding-left: 4%;
+  }
+
+  .wishlist-heading h1 {
+    font-size: 32px;
+  }
+
+  .empty-wishlist {
+    padding: 48px 18px;
   }
 }

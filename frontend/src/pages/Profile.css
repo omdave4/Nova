@@ -40,6 +40,7 @@
   display: flex;
   align-items: center;
   gap: 20px;
+  min-width: 0;
 }
 
 .profile-avatar {
@@ -65,6 +66,7 @@
 .profile-top p {
   color: #888;
   font-size: 13px;
+  overflow-wrap: anywhere;
 }
 
 .profile-divider {
@@ -175,5 +177,35 @@
 
   .profile-form-heading h3 {
     font-size: 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .profile-section {
+    padding-right: 4%;
+    padding-left: 4%;
+  }
+
+  .profile-card {
+    padding: 18px;
+  }
+
+  .profile-top {
+    gap: 14px;
+  }
+
+  .profile-avatar {
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+  }
+
+  .profile-top h2 {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .profile-actions {
+    flex-wrap: wrap;
   }
 }

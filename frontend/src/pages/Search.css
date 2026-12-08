@@ -97,12 +97,13 @@
 
 .search-product-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
 }
 
 .search-product-card {
   background-color: white;
+  min-width: 0;
   overflow: hidden;
   transition: 0.3s;
 }
@@ -157,6 +158,7 @@
   font-size: 19px;
   font-weight: 500;
   margin: 10px 0;
+  overflow-wrap: anywhere;
 }
 
 .search-product-price {
@@ -236,5 +238,21 @@
     align-items: flex-start;
     gap: 10px;
     flex-direction: column;
+  }
+}
+
+@media (max-width: 400px) {
+  .search-section {
+    padding-right: 4%;
+    padding-left: 4%;
+  }
+
+  .search-box {
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  .search-heading h1 {
+    font-size: 31px;
   }
 }
