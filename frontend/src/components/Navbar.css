@@ -1,0 +1,238 @@
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  min-height: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: #f5f2ea;
+  position: relative;
+  z-index: 100;
+  border-bottom: 1px solid #e9e4d9;
+}
+
+/* LOGO */
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #17251f;
+  letter-spacing: 2px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #b58a57;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #17251f;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: #b58a57;
+}
+
+/* NAVIGATION ICONS */
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 18px;
+}
+
+.nav-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #17251f;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-action:hover {
+  color: #b58a57;
+}
+
+/* CART */
+
+.cart-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #17251f;
+  text-decoration: none;
+}
+
+.cart-icon:hover {
+  color: #b58a57;
+}
+
+.cart-icon span {
+  position: absolute;
+  top: -11px;
+  right: -12px;
+  background: #b58a57;
+  color: white;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ACCOUNT DROPDOWN */
+
+.account-dropdown {
+  position: relative;
+}
+
+.account-user-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #17251f;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.account-user-btn:hover {
+  color: #b58a57;
+}
+
+.account-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 175px;
+  padding-top: 15px;
+  z-index: 200;
+}
+
+.account-dropdown:hover .account-dropdown-menu,
+.account-dropdown:focus-within .account-dropdown-menu {
+  display: block;
+}
+
+.account-dropdown-menu a,
+.account-dropdown-menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px 15px;
+  border: none;
+  background: white;
+  color: #17251f;
+  text-decoration: none;
+  text-align: left;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.account-dropdown-menu a:hover,
+.account-dropdown-menu button:hover {
+  background: #f5f2ea;
+  color: #a17b4b;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .navbar {
+    padding: 18px 4%;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-icons {
+    gap: 16px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .nav-icons {
+    gap: 17px;
+    font-size: 17px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 22px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .account-user-btn span {
+    display: none;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .navbar {
+    padding: 15px 4%;
+  }
+
+  .nav-links {
+    gap: 12px 16px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-icons {
+    gap: 13px;
+  }
+}

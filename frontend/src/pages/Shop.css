@@ -1,0 +1,143 @@
+
+.shop-section {
+  padding: 65px 7%;
+  background: #faf9f6;
+  min-height: 80vh;
+}
+
+.shop-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.shop-heading span {
+  color: #a17b4b;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.shop-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  color: #17251f;
+  margin: 15px 0;
+}
+
+.shop-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.shop-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 1px solid #e8e4dc;
+  border-bottom: 1px solid #e8e4dc;
+}
+
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.category-filters button {
+  padding: 10px 17px;
+  border: 1px solid #ddd;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.category-filters button:hover,
+.category-filters button.active {
+  background: #17251f;
+  border-color: #17251f;
+  color: white;
+}
+
+.shop-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.shop-sort label {
+  color: #666;
+  font-size: 13px;
+}
+
+.shop-sort select {
+  padding: 11px 14px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #17251f;
+  outline: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.shop-results {
+  margin: 25px 0;
+}
+
+.shop-results p {
+  color: #888;
+  font-size: 13px;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.shop-empty {
+  text-align: center;
+  padding: 70px 20px;
+  color: #777;
+}
+
+.shop-empty h2 {
+  color: #17251f;
+  font-family: Georgia, serif;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 1000px) {
+  .shop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .shop-section {
+    padding: 45px 5%;
+  }
+
+  .shop-heading h1 {
+    font-size: 32px;
+  }
+
+  .shop-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+  }
+}

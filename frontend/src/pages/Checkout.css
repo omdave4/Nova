@@ -1,0 +1,137 @@
+
+.checkout-section {
+  min-height: 100vh;
+  padding: 70px 8%;
+  background-color: #f5f2ea;
+}
+
+/* HEADING */
+.checkout-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.checkout-heading span {
+  color: #a17b4b;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+.checkout-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  font-weight: 500;
+  color: #17251f;
+  margin: 12px 0;
+}
+
+.checkout-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* CHECKOUT FORM */
+.checkout-container {
+  max-width: 750px;
+  margin: auto;
+}
+
+.checkout-form {
+  background-color: #fff;
+  padding: 45px;
+  border: 1px solid #e8e3d9;
+}
+
+.checkout-form h2 {
+  font-family: Georgia, serif;
+  color: #17251f;
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.checkout-form label {
+  display: block;
+  color: #17251f;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 22px;
+  border: 1px solid #dedbd3;
+  outline: none;
+  font-size: 14px;
+  color: #17251f;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  border-color: #a17b4b;
+}
+
+.checkout-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.checkout-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* BUTTON */
+.place-order-btn {
+  width: 100%;
+  padding: 17px;
+  margin-top: 10px;
+  border: none;
+  background-color: #17251f;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.place-order-btn:hover {
+  background-color: #a17b4b;
+}
+
+.back-to-cart {
+  display: block;
+  text-align: center;
+  margin-top: 22px;
+  color: #17251f;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .checkout-section {
+    padding: 45px 5%;
+  }
+
+  .checkout-form {
+    padding: 25px 20px;
+  }
+
+  .checkout-heading h1 {
+    font-size: 36px;
+  }
+
+  .checkout-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

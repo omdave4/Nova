@@ -1,0 +1,179 @@
+
+.profile-section {
+  min-height: 75vh;
+  padding: 65px 8%;
+  background: #f5f2ea;
+}
+
+.profile-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-heading > span {
+  color: #a17b4b;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.profile-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #17251f;
+  margin: 12px 0;
+}
+
+.profile-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.profile-card {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.04);
+}
+
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #17251f;
+  color: #d9b98c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-family: Georgia, serif;
+}
+
+.profile-top h2 {
+  color: #17251f;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 7px;
+}
+
+.profile-top p {
+  color: #888;
+  font-size: 13px;
+}
+
+.profile-divider {
+  height: 1px;
+  background: #eee;
+  margin: 30px 0;
+}
+
+.profile-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.profile-form-heading h3 {
+  font-family: Georgia, serif;
+  color: #17251f;
+  font-size: 21px;
+}
+
+.profile-form-heading button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #a17b4b;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.profile-card form label {
+  display: block;
+  margin: 20px 0 9px;
+  color: #555;
+  font-size: 13px;
+}
+
+.profile-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #ddd;
+  padding: 0 15px;
+  height: 50px;
+  color: #a17b4b;
+}
+
+.profile-input input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #17251f;
+  font-size: 14px;
+}
+
+.profile-input input:disabled {
+  color: #777;
+  cursor: not-allowed;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.profile-actions button {
+  padding: 13px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.profile-cancel {
+  background: #eee;
+  color: #555;
+}
+
+.profile-save {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #17251f;
+  color: white;
+}
+
+.profile-save:hover {
+  background: #a17b4b;
+}
+
+@media (max-width: 600px) {
+  .profile-section {
+    padding: 45px 5%;
+  }
+
+  .profile-card {
+    padding: 22px;
+  }
+
+  .profile-heading h1 {
+    font-size: 30px;
+  }
+
+  .profile-form-heading h3 {
+    font-size: 18px;
+  }
+}

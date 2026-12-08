@@ -1,0 +1,155 @@
+
+.product-card {
+  background-color: #fff;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+  background-color: #eeeae1;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+/* PRODUCT TAG */
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #17251f;
+  color: white;
+  padding: 7px 12px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  z-index: 2;
+}
+
+/* WISHLIST HEART */
+
+.wishlist-heart {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: #17251f;
+  border: none;
+  border-radius: 50%;
+  font-size: 17px;
+  cursor: pointer;
+  z-index: 5;
+  transition: 0.3s;
+}
+
+.wishlist-heart:hover {
+  background-color: #17251f;
+  color: white;
+  transform: scale(1.1);
+}
+
+.wishlist-heart.active {
+  color: #d94b55;
+}
+
+.wishlist-heart.active:hover {
+  background-color: #d94b55;
+  color: white;
+}
+
+/* PRODUCT INFORMATION */
+
+.product-info {
+  padding: 20px;
+}
+
+.product-category {
+  color: #a17b4b;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.product-info h3 {
+  font-size: 19px;
+  color: #17251f;
+  margin: 10px 0;
+}
+
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.product-price span {
+  font-size: 18px;
+  font-weight: bold;
+  color: #17251f;
+}
+
+.product-price del {
+  color: #999;
+  font-size: 14px;
+}
+
+/* VIEW PRODUCT BUTTON */
+
+.product-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #17251f;
+  background-color: transparent;
+  color: #17251f;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-btn:hover {
+  background-color: #17251f;
+  color: white;
+}
+.product-stock {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.product-stock.in-stock {
+  color: #26965a;
+}
+
+.product-stock.low-stock {
+  color: #d18a18;
+}
+
+.product-stock.out-of-stock {
+  color: #d93636;
+}

@@ -1,0 +1,180 @@
+
+.auth-section {
+  min-height: 80vh;
+  padding: 60px 20px;
+  background: #f5f2ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 40px;
+  background: white;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+}
+
+.auth-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-heading span {
+  color: #a17b4b;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.auth-heading h1 {
+  font-family: Georgia, serif;
+  color: #17251f;
+  font-size: 34px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.auth-heading p {
+  color: #888;
+  font-size: 13px;
+}
+
+.auth-card form label {
+  display: block;
+  color: #444;
+  font-size: 13px;
+  margin: 17px 0 8px;
+}
+
+.auth-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #ddd;
+}
+
+.auth-input svg {
+  color: #a17b4b;
+  font-size: 14px;
+}
+
+.auth-input input {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.show-password {
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.show-password input {
+  accent-color: #17251f;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  border: none;
+  background: #17251f;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.auth-submit:hover {
+  background: #a17b4b;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 25px;
+  color: #777;
+  font-size: 13px;
+}
+
+.auth-switch a {
+  color: #a17b4b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (max-width: 500px) {
+  .auth-card {
+    padding: 28px 20px;
+  }
+}
+
+.forgot-password-link {
+  text-align: right;
+  margin-top: 12px;
+}
+
+.forgot-password-link a {
+  color: #a17b4b;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.forgot-password-link a:hover {
+  text-decoration: underline;
+}
+
+/* COMBINED ACCOUNT PAGE */
+
+.account-card {
+  max-width: 480px;
+}
+
+.account-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.account-tabs button {
+  padding: 14px 8px;
+  border: none;
+  background: transparent;
+  color: #777;
+  cursor: pointer;
+  font-size: 14px;
+  border-bottom: 2px solid transparent;
+}
+
+.account-tabs button.active {
+  color: #17251f;
+  font-weight: bold;
+  border-bottom-color: #a17b4b;
+}
+
+.account-form-title {
+  color: #17251f;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.account-card .auth-switch button {
+  border: none;
+  background: none;
+  color: #a17b4b;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.account-card .auth-switch button:hover {
+  text-decoration: underline;
+}
